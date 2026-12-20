@@ -95,6 +95,11 @@ Every entry is tagged by how it runs:
 
 <a href="https://stackexchange.com/users/7551592"><img src="https://stackexchange.com/users/flair/7551592.png" width="208" height="58" alt="profile for Felix on Stack Exchange, a network of free, community-driven Q&amp;A sites" title="profile for Felix on Stack Exchange, a network of free, community-driven Q&amp;A sites"></a>
 
+### [GitReceipt](https://github.com/gitreceipt/gitreceipt) - [gitreceipt](https://github.com/gitreceipt)
+`GitHub Action` Static light and dark SVG cards summarizing your merged pull requests to external public repositories, with offline cryptographic verification.
+
+![GitReceipt card preview](https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/previews/receipt-light.svg)
+
 ## Activity feeds
 
 ### [Blog post workflow](https://github.com/gautamkrishnar/blog-post-workflow) - [gautamkrishnar](https://github.com/gautamkrishnar/)
