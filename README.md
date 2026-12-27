@@ -1,6 +1,6 @@
 # Things you can add to your GitHub profile README
 
-Cards, badges, feeds and GitHub Actions you can drop into your [GitHub profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme), each with a live demo.
+Cards, badges, feeds and GitHub Actions you can drop into your [GitHub profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme), with examples.
 
 Every entry is tagged by how it runs:
 
@@ -61,9 +61,9 @@ Every entry is tagged by how it runs:
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
 
 ### [gh-stats](https://github.com/ShayManor/github-readme-stats) - [ShayManor](https://github.com/ShayManor/)
-`Hosted API` Configurable README widgets for your GitHub stats.
+`Hosted API` `Self-host` Configurable README widgets for your GitHub stats. The public instance was recently reported unavailable; the preview below is static.
 
-[![gh-stats card](https://gh-stats.com/?username=ShayManor)](https://github.com/ShayManor/github-readme-stats)
+[![gh-stats card](https://raw.githubusercontent.com/ShayManor/github-readme-stats/main/assets/examples/composite-midnight.svg)](https://github.com/ShayManor/github-readme-stats)
 
 ### [Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) - [DenverCoder1](https://github.com/DenverCoder1/)
 `Hosted API` Your total contributions, current streak and longest streak.
